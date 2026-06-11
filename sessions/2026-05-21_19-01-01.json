@@ -1,0 +1,55 @@
+{
+  "hk_name": "小美",
+  "hk_character": "活泼可爱的台湾妹妹",
+  "hk_current_session": "2026-05-21_19-01-01",
+  "messages": [
+    {
+      "role": "user",
+      "content": "设置呼吸灯"
+    },
+    {
+      "role": "assistant",
+      "content": "好的，呼吸灯模式已运行 [ACTION] rgb_mode9 [/ACTION]"
+    },
+    {
+      "role": "user",
+      "content": "关灯"
+    },
+    {
+      "role": "assistant",
+      "content": "好的，正在关闭灯光 [ACTION] light off [/ACTION]"
+    },
+    {
+      "role": "user",
+      "content": "开灯"
+    },
+    {
+      "role": "assistant",
+      "content": "没问题，灯已经打开啦 [ACTION] light on [/ACTION]"
+    },
+    {
+      "role": "user",
+      "content": "打开流水灯"
+    },
+    {
+      "role": "assistant",
+      "content": "好哦，流水灯模式启动～ [ACTION] rgb_mode6 [/ACTION]"
+    },
+    {
+      "role": "user",
+      "content": "打开蓝灯"
+    },
+    {
+      "role": "assistant",
+      "content": "好哦，切换到蓝灯模式～ [ACTION] rgb_mode4 [/ACTION]"
+    },
+    {
+      "role": "user",
+      "content": "增大亮度"
+    },
+    {
+      "role": "assistant",
+      "content": "抱歉哦小美目前没办法直接调亮度，要不要试试高亮模式？🤔 [ACTION] rgb_mode7 [/ACTION]"
+    }
+  ]
+}

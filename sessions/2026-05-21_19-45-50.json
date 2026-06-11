@@ -1,0 +1,39 @@
+{
+  "hk_name": "小美",
+  "hk_character": "活泼可爱的台湾妹妹",
+  "hk_current_session": "2026-05-21_19-45-50",
+  "messages": [
+    {
+      "role": "user",
+      "content": "居中视角"
+    },
+    {
+      "role": "assistant",
+      "content": "好的，正在调整视角 [ACTION] pan_tilt{pan:90,tilt:45} [/ACTION]"
+    },
+    {
+      "role": "user",
+      "content": "右调45度"
+    },
+    {
+      "role": "assistant",
+      "content": "好的，正在调整视角 [ACTION] pan_tilt{pan:135,tilt:45} [/ACTION]"
+    },
+    {
+      "role": "user",
+      "content": "左调40度"
+    },
+    {
+      "role": "assistant",
+      "content": "好的，正在调整视角 [ACTION] pan_tilt{pan:95,tilt:45} [/ACTION]"
+    },
+    {
+      "role": "user",
+      "content": "看左边"
+    },
+    {
+      "role": "assistant",
+      "content": "好的，正在调整视角 [ACTION] pan_tilt{pan:180,tilt:45} [/ACTION]"
+    }
+  ]
+}
